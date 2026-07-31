@@ -1,146 +1,194 @@
-<h1 align="center">Hi 👋, I'm Anantha Narayanan</h1>
-<h3 align="center">AI/ML Engineer | B.Tech CSE (AI/ML) @ CHRIST University</h3>
+<h1 align="center">
+  Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">, I'm Anantha Narayanan
+</h1>
+
+<h3 align="center">
+AI/ML Engineer • B.Tech CSE (AI/ML) @ CHRIST University
+</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=AI%2FML+Engineer;Building+RAG+Systems;Machine+Learning+Enthusiast;React+Native+Developer;Always+Learning+New+Things" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=3500&pause=800&color=00F5FF&center=true&vCenter=true&width=800&lines=AI%2FML+Engineer;Building+Intelligent+Systems;Generative+AI+%7C+LLMs+%7C+RAG;React+Native+Developer;Always+Learning+Something+New" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" />
+
+<a href="https://portfolio-work-ff68.vercel.app/">
+<img src="https://img.shields.io/badge/🌊%20Portfolio-Live%20Website-00C2FF?style=for-the-badge"/>
+</a>
+
+<a href="https://linkedin.com/in/anantha-narayanan-66a0bb2aa">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:anantha.narayanan@btech.christuniversity.in">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=AnanthaNarayanan05&label=Profile+Views&color=00bfff&style=flat-square"/>
 </p>
 
 ---
 
-# 🚀 About Me
+# 🌊 Portfolio
 
-🎓 B.Tech in Computer Science with AI/ML at CHRIST University (2023-2027)
+### 🚀 Interactive Portfolio Website
 
-🤖 Passionate about Artificial Intelligence, Machine Learning, NLP and Generative AI
+> Explore my immersive portfolio showcasing projects, skills and experience.
 
-🔭 Currently working on:
+<p align="center">
+
+### 🌐 https://portfolio-work-ff68.vercel.app/
+
+</p>
+
+---
+
+# 💫 About Me
+
+🎓 B.Tech Computer Science (AI & ML) at **CHRIST University**
+
+🤖 Passionate about
+
+- Artificial Intelligence
+- Machine Learning
+- Generative AI
+- NLP
+- Large Language Models
+- Retrieval-Augmented Generation (RAG)
+
+🚀 Currently Building
+
 - 🌱 Machine Learning Seed Quality Classification
 - ✍️ Signature Verification & Forgery Detection
-- 🤖 RAG-based Intelligent Systems
+- 🤖 Intelligent RAG Systems
 
-🌱 Currently Exploring:
-- Transformers
-- LLMs
-- Vector Databases
+🌱 Currently Learning
+
 - Agentic AI
+- Transformers
+- Vector Databases
+- Advanced Prompt Engineering
+- AI System Design
 
-⚡ Fun Fact:
-> I enjoy building intelligent systems that solve real-world problems.
+💡 I enjoy building intelligent systems that solve real-world problems.
 
 ---
 
-# 💻 Tech Stack
+# 🛠 Tech Stack
 
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,html,git,linux" />
+<img src="https://skillicons.dev/icons?i=python,html,git,linux"/>
 </p>
 
-### Machine Learning & AI
-
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch" />
-</p>
+### AI / ML
 
 - Scikit-Learn
+- PyTorch
 - Transformers
 - Hugging Face
 - NLP
 - Deep Learning
+- Prompt Engineering
 - RAG Pipelines
 
 ### Vector Databases
 
 - Milvus
-- ChromaDB
 - Pinecone
+- ChromaDB
 
-### Mobile Development
+### Mobile
 
 - React Native
 - SQLite
 
 ### Cloud & Tools
 
-- AWS EC2
-- Linux
-- Git
-- Gradio
-- Figma
+<p>
+<img src="https://skillicons.dev/icons?i=aws,linux,git,figma"/>
+</p>
 
 ---
 
 # 💼 Experience
 
-## AI/ML Engineer Intern | ILogicplus
+## AI/ML Engineer Intern — ILogicplus
 
-- Developed end-to-end RAG pipelines using Mistral and LLaMA.
-- Processed and indexed 5000+ documents using Milvus Vector Database.
-- Applied prompt engineering and semantic search optimization.
-- Deployed and tested solutions on AWS EC2.
+✔ Built end-to-end RAG systems using Mistral & LLaMA
 
-## React Native Developer Intern | ILogicplus
+✔ Indexed 5000+ documents using Milvus
 
-- Developed new React Native features for KiApp.
-- Built Document Vault modules with SQLite.
-- Implemented multi-photo camera workflows.
-- Fixed critical UI issues across multiple screens.
-- Delivered production-ready APK builds.
+✔ Optimized semantic search and prompt engineering
+
+✔ Deployed AI pipelines on AWS EC2
+
+---
+
+## React Native Developer Intern — ILogicplus
+
+✔ Developed production-ready mobile features
+
+✔ Built Document Vault using SQLite
+
+✔ Implemented camera workflows
+
+✔ Fixed UI issues across multiple modules
 
 ---
 
 # 🚀 Featured Projects
 
-### 🧬 Disease Prediction by RNA Structural Modeling
+🧬 Disease Prediction by RNA Structural Modeling
 
-Machine learning-based biological prediction system using feature engineering and model evaluation.
+🌱 Machine Learning Seed Quality Classification
 
-### 🔥 Smart Fire Safety & Emergency Response System
+✍️ Signature Verification & Forgery Detection
 
-IoT-enabled intelligent fire safety solution with real-time smoke detection and emergency alerts.
+🤖 CodeSenseAI — AI Code Review Assistant
 
-### ✍️ Signature Verification & Forgery Detection System
+📄 LUMINA — Browser-Based RAG Assistant
 
-Image processing and OpenCV-based system for detecting forged signatures.
+🏠 Serene Homes NGO Technology Platform
 
-### 🌱 Machine Learning Seed Quality Classification
-
-ML model for evaluating seed quality based on physical characteristics and defects.
-
-### 🏠 Serene Homes – NGO Technology Project
-
-React Native application for resident monitoring and secure access management.
+🔥 Smart Fire Safety & Emergency Response System
 
 ---
 
 # 📜 Certifications
 
-✔ AWS Academy Cloud Core Concepts
+🏅 AWS Academy Cloud Core Concepts
 
-✔ Data Science – Cisco
+🏅 Cisco Data Science
 
-✔ Machine Learning Using Python – Simplilearn
+🏅 Machine Learning Using Python
 
-✔ Configure and Test Network Connectivity – Coursera
+🏅 Coursera Network Connectivity
 
-✔ Data Ethics and Privacy – SWAYAM
+🏅 Prompt Engineering
+
+🏅 Cyber Security & Ethics
 
 ---
 
-# 📊 GitHub Stats
+# 📊 GitHub Analytics
 
 <p align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AnanthaNarayanan05&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnanthaNarayanan05&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=AnanthaNarayanan05&theme=tokyonight&hide_border=true"/>
+
 </p>
 
 ---
@@ -148,7 +196,9 @@ React Native application for resident monitoring and secure access management.
 # 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&row=1&column=7" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=AnanthaNarayanan05&theme=tokyonight&no-frame=true&row=1&column=7"/>
+
 </p>
 
 ---
@@ -156,31 +206,49 @@ React Native application for resident monitoring and secure access management.
 # 📈 Contribution Graph
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AnanthaNarayanan05&theme=tokyo-night"/>
+
 </p>
 
 ---
 
 # 🌐 Connect With Me
 
-<p align="left">
-<a href="https://linkedin.com/in/anantha-narayanan-66a0bb2aa">
-<img src="https://skillicons.dev/icons?i=linkedin" />
+<p align="center">
+
+<a href="https://portfolio-work-ff68.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00C2FF?style=for-the-badge"/>
 </a>
+
+<a href="https://linkedin.com/in/anantha-narayanan-66a0bb2aa">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="mailto:anantha.narayanan@btech.christuniversity.in">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+
 </p>
 
-📧 **Email:** anantha.narayanan@btech.christuniversity.in
-
-💼 **LinkedIn:** https://linkedin.com/in/anantha-narayanan-66a0bb2aa
-
-📍 **Bengaluru, Karnataka, India**
+📍 Bengaluru, Karnataka, India
 
 ---
 
-# ⚡ Quote
+# 💭 Quote
 
-> "Building intelligent systems and turning ideas into impactful AI solutions."
+> Building intelligent systems that create real-world impact through AI.
 
 ---
 
-<h3 align="center">Thanks for visiting! ⭐</h3>
+<p align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AnanthaNarayanan05&theme=tokyonight"/>
+
+</p>
+
+---
+
+<h3 align="center">
+⭐ Thanks for visiting my profile! ⭐
+</h3>
